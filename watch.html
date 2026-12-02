@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watch & Services | CFF Mlolongo</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f5f5; color: #222; }
+    header { background: #1d3557; color: white; padding: 24px 16px; text-align: center; }
+    header h1 { margin: 0 0 4px; }
+    header p { margin: 0; opacity: 0.9; }
+    main { max-width: 600px; margin: 0 auto; padding: 16px; }
+    h2 { margin: 28px 0 8px; color: #1d3557; }
+    .btn { display: block; background: #1d3557; color: white; text-decoration: none;
+           padding: 14px; margin: 10px 0; border-radius: 8px; text-align: center; font-size: 1.05rem; }
+    .btn:hover { background: #457b9d; }
+    .btn.green { background: #2a9d8f; }
+    .btn.green:hover { background: #21867a; }
+    .card { background: white; border-radius: 8px; padding: 12px 16px; margin: 8px 0; }
+    .card strong { display: block; margin-bottom: 2px; }
+    footer { text-align: center; padding: 24px 16px; font-size: 0.85rem; color: #666; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CFF Mlolongo</h1>
+    <p>Christian Foundation Fellowship</p>
+  </header>
+
+  <main>
+
+    <h2>Watch live</h2>
+    <a class="btn" href="https://www.tiktok.com/@cff.mlolongo" target="_blank" rel="noopener">Watch on TikTok</a>
+    <a class="btn" href="https://www.youtube.com/@cff_mlolongo" target="_blank" rel="noopener">Watch on YouTube</a>
+
+    <h2>Past messages</h2>
+    <a class="btn" href="https://www.youtube.com/@cff_mlolongo/videos" target="_blank" rel="noopener">Browse past messages</a>
+
+    <h2>Order of services</h2>
+    <div class="card"><strong>Sunday First Service (English)</strong>7:30 AM - 10:00 AM</div>
+    <div class="card"><strong>Sunday Second Service (Swahili)</strong>11:00 AM - 1:30 PM</div>
+    <div class="card"><strong>Lunch Hour (Monday - Friday)</strong>12:00 PM - 2:00 PM</div>
+    <div class="card"><strong>Tuesday Miracle Service</strong>6:00 PM - 8:00 PM</div>
+    <div class="card"><strong>Friday Mini Kesha</strong>6:00 PM - 8:00 PM</div>
+
+    <h2>New here?</h2>
+    <a class="btn green" href="https://forms.gle/Kxuimgyt1fn1HF1o7" target="_blank" rel="noopener">
+      Tell us about yourself
+    </a>
+
+    <h2>Contact us</h2>
+    <a class="btn" href="https://wa.me/254XXXXXXXXX" target="_blank" rel="noopener">Message us on WhatsApp</a>
+
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> CFF Mlolongo
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
